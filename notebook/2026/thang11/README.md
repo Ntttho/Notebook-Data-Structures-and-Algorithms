@@ -1,4 +1,11 @@
 # Tháng 11 Của Quẫy
+2811. 
+    sắp hết tháng bùng nổ
+- có nên làm cái này hay là nên làm cái kia không ta?
+- những câu hỏi ý kiến của tôi nhưng mang lại giá trị lợi ích cho ẻm, sao mà nó tình dữ trời
+- ông trời ơi tôi yêu em nhiều quá, nghĩ về em suốt
+- đm kĩ thuật số dể mà sao nhiều vậy? ai cứu t với
+- đi ngủ sớm thôi
 2711. 
     Tôi không thể giận cô ấy được
 - tôi giận lắm luôn, giận vì cô ấy không nói rõ ràng, giận vì tôi ở 1 không gian khác đã rời bỏ em, giận vì tôi là một đứa không hề đủ tốt
