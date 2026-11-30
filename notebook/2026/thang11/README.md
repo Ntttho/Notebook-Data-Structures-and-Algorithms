@@ -1,4 +1,13 @@
 # Tháng 11 Của Quẫy
+2911. 
+    oke gay, genshin impact, oke chí hướng
+- thứ quan trọng bayh vấn là thi học kì nhưng vẫn không tốn thời gian lắm khi không chơi game, tôi chỉ xem thôi, chỉ xem để biết cái sở thích của em ấy thôi, chứ máy tôi thì tôi chưa chơi được:O
+- thực tế thì quan tâm em từ đầu tới cuối
+- nhỏ thì sợ mẹ đau, mẹ ốm
+- lớn lên rồi thì lo cho cả mẹ, lẩn em, thương em dã man luôn mà hong giúp được em nhiều, nhưng gì phải lo, hoàn toàn có thể giúp được em mà
+- tôi thực sự vui và ít suy nghĩ nhiều lại khi thấy một số tín hiệu tốt, tích cực, có thể là đang dần dần bắt nhịp được với cô gái của đời mình
+
+
 2811. 
     sắp hết tháng bùng nổ
 - có nên làm cái này hay là nên làm cái kia không ta?
