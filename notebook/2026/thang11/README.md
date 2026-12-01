@@ -1,4 +1,10 @@
 # Tháng 11 Của Quẫy
+3011. 
+    cô ấy có một cậu bạn
+- ơ thì cũng ganh tị chứ, mối quan hệ bạn bè nhưng cũng có phần lớn mình hong có biết về 2 người họ, cũng tạo ra một cảm giác suy nghĩ rất là nhiều
+- vấn đề là em bảo 2 người là bạn đi đâu cũng có nhau, tôi mới bị ganh tị đôi phần, cái gì cũng nhắn cho nhau cơ
+- bất kỳ ai cũng sẽ giống tôi ganh tị, gen tuông mù quán khi mà mối quan hệ của mình xuất hiện một nhân tố gì đó mà mình không mong muốn. chẳng vì lý do gì cả, chỉ là có cảm giác không an toàn phần lớn thôi, cảm giác mình luôn núp sau cái bóng, luôn là người đến sau, vậy đó
+
 2911. 
     oke gay, genshin impact, oke chí hướng
 - thứ quan trọng bayh vấn là thi học kì nhưng vẫn không tốn thời gian lắm khi không chơi game, tôi chỉ xem thôi, chỉ xem để biết cái sở thích của em ấy thôi, chứ máy tôi thì tôi chưa chơi được:O
