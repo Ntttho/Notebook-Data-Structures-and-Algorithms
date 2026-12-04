@@ -59,5 +59,5 @@
 - tao làm mọi thứ uể oải, tao nhịn ăn, tao méo ăn gì 2 hôm nay rồi ngoài 3 trái trứng lúc tối
 - tao yêu thương bạn vậy mà sao kỳ dữ ta, tạo cho bạn cảm giác an toàn như thế.
 - rồi cuối cùng tao là người sai vì khi tao dành thời gian nuôi cảm xúc của mình, không được đáp lại, và được bonus thêm cảm giác tồi tệ cực kỳ.
-- haizzzz tao ghét cái cảm xúc này quá, chỉ cần lời hỏi thăm, trêu chọc, làm phiền tao (tao có thể tập trung được khi ai đó làm phiền vì adhd), lời yêu thương, và cả sự an toàn, sự chắc chắn nữa. ***Bộ máy cái này nó khó quá hả***, sao mà tao bị đẫy ra xa hoài vậy?
+- haizzzz tao ghét cái cảm xúc này quá, chỉ cần lời hỏi thăm, trêu chọc, làm phiền tao (tao có thể tập trung được khi ai đó làm phiền vì adhd), lời yêu thương, và cả sự an toàn, sự chắc chắn nữa. ***Bộ máy cái này nó khó quá hả trời=((*** dỗi ghê, sao mà tao bị đẫy ra xa hoài vậy?
 - đi ngủ ngày mới tính
