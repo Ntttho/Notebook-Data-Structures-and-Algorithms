@@ -61,3 +61,6 @@
 - rồi cuối cùng tao là người sai vì khi tao dành thời gian nuôi cảm xúc của mình, không được đáp lại, và được bonus thêm cảm giác tồi tệ cực kỳ.
 - haizzzz tao ghét cái cảm xúc này quá, chỉ cần lời hỏi thăm, trêu chọc, làm phiền tao (tao có thể tập trung được khi ai đó làm phiền vì adhd), lời yêu thương, và cả sự an toàn, sự chắc chắn nữa. ***Bộ máy cái này nó khó quá hả trời=((*** dỗi ghê, sao mà tao bị đẫy ra xa hoài vậy?
 - đi ngủ ngày mới tính
+- 7h rồi mớ cái t chẳng muốn làm gì
+---
+- Sao quá nhiều chuyện xãy ra với tao vậy? Vấn đề học hành, vấn đề tình cảm, vấn đề gia đình, vấn đề công việc, và cả vấn đề về bệnh tuổi già của mẹ tao nữa. Tao phải làm gì bay giờ? Tao không thể gánh hết nổi.
