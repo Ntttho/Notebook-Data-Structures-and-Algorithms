@@ -2,3 +2,62 @@
 112. 
     buổi sáng quá nhiều suy nghĩ
 - tao cảm giác tao không được an toàn
+
+0212. 
+    Nghèo là cái tội hả
+- nói đúng sao mà méo nói gì cũng đòi yêu vậy ta, vốn dĩ 2 múc sống khác nhau rồi mà
+- mé méo hiểu tại sao mọi người nói con gái: "hãy sẳn sàng với chàng trai có 10 và cho bạn 10", thiệt sự hảm vaiz dị, tao có bao nhiêu t trao hết cái mạng của t cho họ rồi, t đã đủ hiểu cái cảm giác mập mờ là như nào
+- vốn dĩ thì tao quản lý tiền rất giỏi, và những cái thư không cần thiết thì không baoh tao chi
+- từ khi quen bạn tới giờ tôi thực sự là quản lý rất tốt tiền đấy, từ cái số dư cho bạn ăn uống, đến sinh hoạt, tiền điện nước tiền nhà, không khi nào vược quá mức
+- baoh cũng vậy vốn dĩ mình không có kinh tế mà sao mình đòi mình được yêu thương
+- thậm chí mình còn chẳng baoh nói mình yêu chính bản thân mình
+- **Nhưng thật sự là mình không có nhu nhược đâu, mình viết ở đây, mình giữ trong lòng, mình không hề nhu nhược**
+- **Mình sẽ kiên nhẵn đến cùng, mình không nói đâu, mình không suy nghĩ vậy nữa, đàn ông mà như nhược vậy làm mọe đàn bà đi**
+
+312. 
+    Chợt nhận ra khi bản thân thật sự bị bệnh tâm lý
+- nếu nói về căn bệnh trầm cảm thì chắc chắn sẽ là không đúng vì mình vẫn tiếp xúc, vấn nói chuyện, vấn cởi mở, xã hội mình rất là okela
+- nhưng nếu nói về căn bệnh **rồi loạn lo âu** thì chắc chắn là nó rồi
+    - baoh cũng vậy luôn suy nghĩ đến tình trạng xấu và tốt nhất
+    - đến cái mức mà ngta họ nói t là nhu nhược
+    - t sẽ từ bỏ cái suy nghĩ xấu nhất này đi nha
+    - một cuộc sống méo thể nào là đúng nếu như mọi sự không công bằng
+    - lúc lên voi lúc xuống chó, nên mọi thứ cứ để nó tự nhiên như nhiên đi, đến đâu thì đến
+- mọi mối quan hệ sẽ tự động tốt đẹp khi m không còn kỳ vọng về nó nữa
+    - có vẽ như điều này đúng
+    - và giờ là 12h58 của ngày 4/12 rồi, cái gì "ngày quốc tế ôm nhau" hả, tao méo có người yêu, thậm chí là chưng từng được yêu. tao chỉ ảo tưởng qua những hành động lời nói ngay lúc cảm xúc người ta họ nhất thời thôi
+    - tao lo lắng chứ, lo cho mối quan hệ này. cái thứ mà tao gọi là dục cả cái mạng tao ra mà đánh đổi, tới chừ t nhìn lại thì t nhận ra t thay đổi nhiều lắm, trong gần 2 tháng qua thì nó lên xuống, hụt hẩn có vui có, tưởng tượng là có nhất
+    - overal đi ha, tao suy nghĩ nhiều lắm á
+    - tao quyết định sẽ kiên nhẳn theo đuổi cô gái này tới cùng, nhưng t sẽ không kỳ vọng nữa
+        - tao không kỳ vọng là được thấu hiểu (vì tao méo cần ai hiểu)
+        - tao không kỳ vọng được yêu thương vì méo ai yêu tao bằng cái quạt yêu tao cả
+        - tao chẳng quần què gì mà đem máy cái suy nghĩ tào lao của căng bệnh gắn bó lo âu ra để nói chuyện với bất kỳ ai không hiểu cả
+        - tao muốn tập trung vào những gì trước mặt, nước tới đâu hay tới đó
+- 4h30p sáng, mới về
+    - có 1 chú ở hồ đá, chú ở giá, chú hong có con, chú vui cười, chú làm bếp, chủ rất là thoải mái tự do luôn
+    - chú hỏi có người yêu chưa mà chú thấy nãy giờ gái đi qua quá trời m không nhìn đứa nào
+    - thế là t tự tin chỉ vào kẹp tóc trên xe dạ con có rồi chú ạ, bạn gái con ở củ chi, ở xa lâu gặp lần nhớ lắm chú, bùn quá con đi ra đây nè
+    - chú: ờm vậy 1 tuần gặp 1 lần thôi cho đở cực
+        - tao biết chú nghe t mắt bệnh tâm lý "rối loạn lo âu" rồi chú mới bảo thêm
+    - cũng đừng có lo lắng gì nhiều con, con gái thời nay phức tạp lắm, nhiều khi nó sợ con thấy hết mọi thứ về nó rồi con chán nó thôi, nên từ từ tìm hiểu đi con
+    - ờm con cảm câu chuyện của chú với cả người củ, đã cho con hiểu thêm về cô bạn mà con theo đuổi ạ
+
+0412. 
+    tại sao phải cố gồng với người chẳng quan tâm mình
+- thực tế thì t chẳng cực quan tâm là bạn xem tao là cái gì, 
+    - là cảm giác kích thích nhất thời
+    - là giữ mối quan hệ mang tính đạo đức cho tao khỏi sụp đổ
+    - ...
+- tao chẳng quan tâm gì cả, tao là người luôn nắm bắt cơ hội, cực kỳ cực kỳ giỏi
+- nhưng mà sao cơ hội của bạn yêu cầu tao phải có quá trời thứ vậy?
+- nếu bạn không có tc gì với t thì sao lại vậy
+    - những lời nói khi bạn cảm giác phấn kích thôi hay sao
+    - những hành động khi bạn nói là kẽ ăn chơi hoàng lương
+    - những cái gọi là đặc quyền khi bạn cho tao không khác gì người trong gia đình
+- nhưng tại sao luôn khắc khẩu với t vậy, không baoh hiểu cho cảm xúc t vậy, rất ít khi nói động viên, rất kiệm lời nói yêu thương..., coi t không khác gì một cái gai vậy
+- tao sẽ làm mọi thứ cực tốt trong khi cảm xúc tao được an toàn, được vui vẽ, được bộc phá, chứ không phải là cảm thấy trì trệ như cả tuần này, thậm chí còn tệ hơn cả tuần vừa rồi
+- tao làm mọi thứ uể oải, tao nhịn ăn, tao méo ăn gì 2 hôm nay rồi ngoài 3 trái trứng lúc tối
+- tao yêu thương bạn vậy mà sao kỳ dữ ta, tạo cho bạn cảm giác an toàn như thế.
+- rồi cuối cùng tao là người sai vì khi tao dành thời gian nuôi cảm xúc của mình, không được đáp lại, và được bonus thêm cảm giác tồi tệ cực kỳ.
+- haizzzz tao ghét cái cảm xúc này quá, chỉ cần lời hỏi thăm, trêu chọc, làm phiền tao (tao có thể tập trung được khi ai đó làm phiền vì adhd), lời yêu thương, và cả sự an toàn, sự chắc chắn nữa. ***Bộ máy cái này nó khó quá hả***, sao mà tao bị đẫy ra xa hoài vậy?
+- đi ngủ ngày mới tính
