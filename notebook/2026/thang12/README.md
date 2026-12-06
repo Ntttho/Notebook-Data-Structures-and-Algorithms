@@ -1,4 +1,9 @@
 # Tháng 12
+512. 
+    Hửu duyên gặp lại anh chú
+- chú tên Huy làm bếp có nhà cửa có xe ở bình dương cả quận 1 luôn, thiệt sự là cảm ơn chú, con hiểu mức sống của con người thành thị, khi mà trong tay họ đã có nhà có xe rồi.
+- con nghiệm ra là khi có nhà có xe, thì câu chuyện về mức sống cao sẽ là một câu chuyện cực kỳ dể dàng
+- xin trời, cho tôi xin nhiều thời gian của cô gái ấy 1 xíu để tao còn thay đổi, mọi thay đổi theo đúng yêu cầu đều cần thời gian dài
 112. 
     buổi sáng quá nhiều suy nghĩ
 - tao cảm giác tao không được an toàn
