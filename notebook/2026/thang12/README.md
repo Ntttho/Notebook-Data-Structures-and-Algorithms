@@ -1,4 +1,21 @@
 # Tháng 12
+612. 
+    sạc pinnnn
+- nói chung là tao cần trưởng thành chửng chạc hơn, chứ hiện tại tao còn quá con nít, toàn tạo ra vấn đề cho người mình yêu thương.
+- vốn dĩ thời gian tới rất chi là bận bịu luôn, có thể là burnout 100% khi gặp bsi
+- gặp em là cái mà t vui nhất từ trước tới giờ, có thể là ít đọng chạm hơn, có thể ít chú ý hơn nhưng cũng chẳng sao cả
+- thứ tao yêu là em, tao sẽ cố gắng chinh phục em, và tao cũng chẳng màn tới thân thể đó, vì nó là của em
+- hmmm sắp tới đi bs để vượt ra khỏi cái kén có luồng an toàn gay mất tự do cho người khác
+    - cái suy nghĩ tiêu cực
+    - cái mà t từng áp đặt nó lên t rất nhiều
+    - kể cả mẹ và kể cả em nữa
+    - nó kiểu này nè: "thế giới này quá tốn thiếu nếu không còn mẹ và em" 
+    - nên tao sẽ gặp bsi tâm lý và chắc chắn là sẽ hết bệnh ngay thôi
+---
+- anh tạo cho em 1 vùng an toàn tuyệt đối, facebook tiktok cho vào cả, và muốn thì cũng có thể với zalo
+- đánh đổi lại được một chút tình cảm của em anh vui rồi
+- bayh anh vẫn mong muốn cái cảm giác an toàn mà em cho anh nhưng anh sẽ không đòi hỏi nữa, cá thứ tự do của người khác họ không muốn tình nguyện thì mình ép buộc sao được nè đúng hong
+
 512. 
     Hửu duyên gặp lại anh chú
 - chú tên Huy làm bếp có nhà cửa có xe ở bình dương cả quận 1 luôn, thiệt sự là cảm ơn chú, con hiểu mức sống của con người thành thị, khi mà trong tay họ đã có nhà có xe rồi.
