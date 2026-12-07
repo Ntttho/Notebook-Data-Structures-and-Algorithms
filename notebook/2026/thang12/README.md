@@ -1,4 +1,12 @@
 # Tháng 12
+0712. 
+    tư duy của một thằng đàn ông
+- chính xác là nó không muốn cho bất kỳ đứa nào có thể mĩa mai về ghệ hay bạn gái hay là vợ của nó
+- một khi tao đã không thích thì trước mặt t m sẽ thấy thái độ, và muốn cụ thể hơn thì tao sẽ thực hiện hành động mà m sẽ không biết được điều gì
+- muốn tò mò thì trước hết hãy biết về sự phát triển của tụ máu bầm, lúc đó muồn gì t nói cho nghe, soi mói cái đ gì
+--- 
+- được sự nhờ vã của bé nó đã gì đâu ớ, cảm giác mình tồn tại, cảm giác được có ích, cảm giác như thế giới cần tới mình ớ, kiểu nó có ích nó có hiểu biết nó đã
+- thực tế thì đâu cần thiết phải là dỏng dẹo kêu "anhhhhhh" "cái này cái kia" mà chỉ cần nhờ vã mình làm được cái gì đó, là được thấy, là được nghe cái giọng nói thường ngày, bình thường nhưng thích cực luôn
 612. 
     sạc pinnnn
 - nói chung là tao cần trưởng thành chửng chạc hơn, chứ hiện tại tao còn quá con nít, toàn tạo ra vấn đề cho người mình yêu thương.
