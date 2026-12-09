@@ -1,4 +1,26 @@
 # Tháng 12
+0912. 
+    gửi những lời xin lỗi với mọi người (không phải nhu nhược mà đang chuyển đổi trạng thái)
+- mẹ
+    - xin lỗi mẹ rất nhiều, những lần con chẳng chịu nghe trách móc, những cái xàm xí đú, cái đống phiền phức con gay ra
+    - cái ở đây là con chỉ muốn giải tỏa bầu tâm sự cũng đâu cần phải tới mức đấy
+    - xin lỗi những điều làm nhưng trong tiềm thức không biết gay mẹ lo lắng rất nhiều
+    - còn bayh thực sự rất trân quý những cái lời nhắn nhủ của mẹ nói!
+- em
+    - xin lỗi em vì trước tới giờ chưa bao giờ là đúng thời điểm cả, chưa bao giờ là đủ trưởng thành
+    - xin lỗi vì cái sự thiếu chính chắn của bản thân đã gay ra quá nhiều phiền toái
+    - cũng chỉ do muốn "thấu hiểu em" và cảm giác "nằm cái cái kén an toàn" mà lại để em giải thích rất nhiều, tốn tg vch ra
+    - xin lỗi vì một người chưa đủ ngang bướng, tung hoành ngang dọc, để em chỉ bảo rất nhiều, thật sự là lời xin lỗi cũng là lời cảm ơn
+    - sống cho hiện tại và tương lai, hiện tại anh đang level up bản thân, độ chính chắn, quan sát, giao tiếp, và trong tương lai anh sẽ cũng cố kinh tế tài chính sẽ không làm em và mẹ thất vọng
+- tôi
+    - xin lỗi chính bản thân tôi vì những thứ độc hại gắn bó lo âu kèm né tránh và sự yếu đuối trong tiềm thức của chính bản thân mình
+    - xin lỗi vì những thứ tốt đẹp sẽ không được đón nhận nếu như tôi luôn nghĩ nhiều và né tránh chúng, trong suy nghĩ ngụ ý dừng lại mọi thứ để bắt đầu, và tôi sẽ thay đổi nó. chính xác thì ngưng mọi thứ lại để sửa đổi
+    - xin lỗi vì căn bệnh trầm cảm lo âu kéo theo rối loạn lưỡng cực mà hiện tôi có, thực chất thì nó nguyên nhân góc rễ là do tâm lý yếu, do vấn đề dinh dưỡng kèm nỗi lo kéo dài gay ra sự thiếu cân bằng não bộ gì đó, dẫn đến việc làm công việc nhanh chán, và suy nghĩ nhiều dẫn đến lo âu
+    - xin lỗi vì đã không biết tình hình chính bản thân mình
+    - xin lỗi vì đã suýt nữa giết chết 1 nữa trong tôi
+0812. 
+    làm cái người gồng gánh nó khó lắm
+- tao biết tao không giữ tiền nhưng chuyện tiền nông trong nhà tao biết cả, tao biết chi sao tiêu gì, số dư còn lại bao nhiêu, đồng tiền không dể kiếm, nên là tiêu tiền tao không nở tiêu
 0712. 
     tư duy của một thằng đàn ông
 - chính xác là nó không muốn cho bất kỳ đứa nào có thể mĩa mai về ghệ hay bạn gái hay là vợ của nó
