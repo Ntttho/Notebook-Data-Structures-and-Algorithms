@@ -1,4 +1,17 @@
 # Tháng 12
+
+
+1012. 
+    kì này toang
+- cả đời không baoh ăn diện, biết phối đồ chóa gì đâu trời
+- mặt cái quần tay áo sơ mi được rồi ha 
+--- 
+- cái tôi không thiếu là tình yêu tôi trao đi
+- hiểu ra vấn đề cần giải quyết ngay lúc này trong một mối quan hệ chính xác là level up bản thân
+- cái em chưa thấy ở tôi là lực học, làm việc, và những con điểm số cao
+- thứ tôi quan tâm lại là kinh nghiệm khác xa em hoàn toàn luôn
+- nhưng những thứ gì cần làm bayh là level up bản thân, là chăm vào những con điểm cùng với kinh nghiệm kiến thức đi làm (chỉ vậy thôi)
+
 0912. 
     gửi những lời xin lỗi với mọi người (không phải nhu nhược mà đang chuyển đổi trạng thái)
 - mẹ
