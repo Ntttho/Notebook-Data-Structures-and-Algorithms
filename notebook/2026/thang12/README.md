@@ -1,5 +1,24 @@
 # Tháng 12
-
+1112. 
+    love is the best thing we do
+- một ngày bình thường với căn bệnh rối loạn lo âu, vẫn chưa cảng được adhd rối loạn tập trung nhưng
+    - nó đã có ý nghĩa hơn khi thằng cu em mở mắt là lao đầu vào ôn tập
+    - là khi nó suy nghĩ về một tương lai không đủ chứng minh là không thể che chở cho bất kỳ ai
+- tổ cha ông bác sĩ, ông nói với mẹ tui làm gì dạy, bà ngày nào cũng gọi 4 5 lần canh tui ăn cơm ngủ nghĩ là sao trời
+    - tới chừ mới thấy có gia đình ý nghĩa là khi mình bị gặp vấn đề vẫn còn họ ở bên
+    - thật sự là dù gia đình tao khuyết vắn đi 1 điểm tựa gọi là cái nóc nhà, thì nó đã được thay thế bằng sự trưởng thành trong rất nhiều mặt của một thằng tồ này
+    - nó không dám chắc là sẽ sống được rất lâu nhưng nó dám khẳng định là không chết trước khi người yêu thương nó rời đi
+- tôi không trách ai hết, tôi tự trách mình chưa đủ vững vàng với những mục tiêu mà tôi đặt ra
+    - cái thứ kiến thức uyên bác đó tôi trách sao mình chỉ học về một mảng
+    - những điều mình tiêu cực trong thời gian rảnh đó nó thật sự không đáng để nó phải chi trả
+    - tương lai của nó thì chắc chắn nó phải hiểu rõ được, và cái thứ dở hơi này nó phải tập để triệt tiêu đi
+    - dể mà, chẳng cần ai hiểu, chẳng cần ai lo lắng nhiều, có một người vài người thấu cảm là đủ rồi
+    - học và làm việc thôi nào
+- ***"love is the best thing we do"*** và tôi đã làm nó nhưng để có nó thì, ơm, chắc chắn là do năng lực rồi, và chừ thì tôi chắc chắn một điều rằng là tôi sẽ có được nó, tôi làm được. Đàn ông nói là làm được!
+    - Những ngày tháng tiêu cực dần qua, thế giới muôn màu dần đến và theo quy định thì cái cuối cùng vẫn là tương lai
+    - chẳng thể nói trước, nhưng hoàn toàn có thể đặt mục tiêu ra và thực hiện cho đến lúc hoàn thành
+    - WHAT THE FUCK AM I LOOKING FOR? WHAT THE FUCK AM I DOING?
+    - I LOOKING FOR MYSELF AND I DO FOR MYSELF, MY FUTURE. NOBODY MAKE ME FAILSE
 
 1012. 
     kì này toang
