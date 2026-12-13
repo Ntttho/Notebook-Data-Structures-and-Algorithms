@@ -1,4 +1,16 @@
 # Tháng 12
+1312. 
+    cảm ơn về lời hứa hẹn của em, anh cảm giác an toàn rồi
+- chờ cho tới khi an toàn tuyệt đối, thì trong thời gian đó anh sẽ update bản thân chính mình, anh sẽ chững chạc hơn, sẽ mạnh mẽ, quyệt liệt hơn trong mọi công việc
+- chuyện củ mà em kể, anh nghe qua anh cũng có chút tủi thân chứ, biết chỉ là có giới hạn, thú vui nhất thời nhưng cũng có chút buồn
+- chuyện củ bỏ qua nhennnn, anh theo đuổi em đến cùng á
+1212. 
+    tự tin nói mình là một đứa thiên tài liệu nó là đúng hay sai
+- liệu có tự kiêu quá không khi tự nhận bản thân với thế giới mình là một thiên tài nghiên cứu mày mò học tập, tất cả mọi lĩnh vực đều có thể nghiên cứu tự học không gì là không thế
+- bất cứ vấn đề phát sinh đều có thể giải quyết được dù nó có tỉ lệ phần trăm không thể, và thiên tài đó chính xác là 1 con quỹ không hề biết phần xuất hiện từ ngày nào
+- chỉ biết rằng nó muốn xuất hiện khi đã quá đủ tàn nhẳn, quá túng thiếu thời gian, quá giới hạn bản thân thôi
+- Và cbj done lý thuyết 2 môn trong 1 ngày 
+
 1112. 
     love is the best thing we do
 - một ngày bình thường với căn bệnh rối loạn lo âu, vẫn chưa cảng được adhd rối loạn tập trung nhưng
