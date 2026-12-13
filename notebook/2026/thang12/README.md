@@ -4,6 +4,7 @@
 - chờ cho tới khi an toàn tuyệt đối, thì trong thời gian đó anh sẽ update bản thân chính mình, anh sẽ chững chạc hơn, sẽ mạnh mẽ, quyệt liệt hơn trong mọi công việc
 - chuyện củ mà em kể, anh nghe qua anh cũng có chút tủi thân chứ, biết chỉ là có giới hạn, thú vui nhất thời nhưng cũng có chút buồn
 - chuyện củ bỏ qua nhennnn, anh theo đuổi em đến cùng á
+- **1 tháng hơn, xã, sảng khoái nha!**
 1212. 
     tự tin nói mình là một đứa thiên tài liệu nó là đúng hay sai
 - liệu có tự kiêu quá không khi tự nhận bản thân với thế giới mình là một thiên tài nghiên cứu mày mò học tập, tất cả mọi lĩnh vực đều có thể nghiên cứu tự học không gì là không thế
