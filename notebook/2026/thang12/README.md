@@ -18,6 +18,7 @@
     - người có não hay không có não, nhắc nhở 1 lần 2 lần thậm chí là 10 lần cũng đôi lúc quên đi mà
     - và tao cũng vậy tao muốn đó là lời nhắc hơn là lời chê, lời phàn nàn, lời mắng mủi
     - những thứ làm khác lạ thì sẽ gay ra nhiều suy nghĩ rắc rối trong tao
+- ***Nói chung là dừng suy nghĩ bạy bạ Tao chỉ là muốn có đặc quyền riêng và không muốn nghe những lời chê trách, thay vào đó là lời nhắc nhở***
 
 1312. 
     cảm ơn về lời hứa hẹn của em, anh cảm giác an toàn rồi
