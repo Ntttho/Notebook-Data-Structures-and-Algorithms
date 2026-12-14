@@ -1,4 +1,24 @@
 # Tháng 12
+1412. 
+    thế giới có 2 tỷ người, tỉ lệ gặp nhau một cách tình cơ là rất thấp
+- vấn đề tâm lý ở tao là do tao kiểm soát nhưng những suy nghĩ tiêu cực vẫn không có bớt đi được
+- có thể đến một lúc nào đó tao sẽ nổ tung
+- tệ ở đây hong phải là tệ trong lòng, tệ cách cư xữ các nói chuyện
+    - tệ trong cách suy nghĩ của tao về người khác, họ có những điểm còn chưa rõ ràng
+    - tệ trong cái nhận định khi người khác nói sai về tao và không phản kháng
+    - tao chỉ là một người nhìn về 2 mặt và tao biết tao cần hạ cái tôi xuống để không sinh chuyện với những thứ quan trọng
+- tính tôi hiền đó giờ mà ta, vấn đề không làm gì thì thôi, động chạm tới lợi ích tao mới lên tiếng chứ
+- định hình lại suy nghĩ trong đầu
+    - một số thứ tao muốn nó rõ ràng rành mạch
+    - tao muốn cá nhân hóa cái thứ quan trọng đấy thành của riêng tao
+---
+- cuộc sống vốn dĩ cá nhân hóa, nhưng khi xuất hiện những con người quan trọng thì chính xác việc cần làm là điều chỉnh lối suy nghĩ cho phù hợp với cả hai bên
+- cái tao muốn là cái biểu cảm của người khác, cái tao muốn là luôn đem lại lợi ích cho mọi người, và không có lời phàn nàn nào về mình
+    - nếu có thể thì tao muốn nghe đó là một lời nhắc nhở hơn là lời chê trách
+    - người có não hay không có não, nhắc nhở 1 lần 2 lần thậm chí là 10 lần cũng đôi lúc quên đi mà
+    - và tao cũng vậy tao muốn đó là lời nhắc hơn là lời chê, lời phàn nàn, lời mắng mủi
+    - những thứ làm khác lạ thì sẽ gay ra nhiều suy nghĩ rắc rối trong tao
+
 1312. 
     cảm ơn về lời hứa hẹn của em, anh cảm giác an toàn rồi
 - chờ cho tới khi an toàn tuyệt đối, thì trong thời gian đó anh sẽ update bản thân chính mình, anh sẽ chững chạc hơn, sẽ mạnh mẽ, quyệt liệt hơn trong mọi công việc
