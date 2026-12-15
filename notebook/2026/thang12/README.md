@@ -1,4 +1,8 @@
 # Tháng 12
+1512. 
+    trước giờ bình thường, tới khi yêu vô chiếm hữu cao vaiz
+- nói thật sự là sự chiếm hữu của một con người tùy theo mức độ yêu và suy nghĩ của người đó về người mình yêu
+- tao cũng vậy, tao muốn cá nhân tao phải là duy nhất, và người tao yêu là duy nhất với tao. Hiện tại thì điều này chỉ 2/3 rồi 1/3 còn lại cảm nhận thiếu do tao suy nghĩ nhiều thôi à
 1412. 
     thế giới có 2 tỷ người, tỉ lệ gặp nhau một cách tình cơ là rất thấp
 - vấn đề tâm lý ở tao là do tao kiểm soát nhưng những suy nghĩ tiêu cực vẫn không có bớt đi được
