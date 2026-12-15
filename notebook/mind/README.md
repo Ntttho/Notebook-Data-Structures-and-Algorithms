@@ -1,7 +1,7 @@
 # Những suy nghĩ trong tôi
 - Note này tạo ra từ ngày 15/12/2026
 - Xin lỗi vì có thể đọc không hiểu
-
+1612. oke suy nghĩ nhiều dừng rồi, và sau mỗi lần như vậy tao không thể làm được gì
 1512. Suy nghĩ trong tao về mối quan hệ
 - mọi suy nghĩ tiêu cực đều nguyên nhân do sự mập mở không rõ ràng
 - hmmm có lẽ nay nói hết về vấn đề suy nghĩ nhiều trong máy nay nha

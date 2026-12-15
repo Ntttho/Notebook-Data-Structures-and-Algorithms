@@ -1,4 +1,10 @@
 # Tháng 12
+1612. 
+    oke suy nghĩ nhiều dừng rồi, và sau mỗi lần như vậy tao không thể làm được gì
+- dọn nhà, thể dục thể thao, rồi dừng suy nghĩ lại các vấn đề tiêu cực lại
+- xu hướng AI làm cả thình sợ thất nghiệp chứ, nhưng vẫn có thể có nền tảng kỹ thuật
+- hmmm có thể là chuyên sâu vô backend chứ không theo frontend vì không biết làm giao diện nhiều
+- 
 1512. 
     trước giờ bình thường, tới khi yêu vô chiếm hữu cao vaiz
 - nói thật sự là sự chiếm hữu của một con người tùy theo mức độ yêu và suy nghĩ của người đó về người mình yêu
