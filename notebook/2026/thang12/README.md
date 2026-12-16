@@ -4,7 +4,10 @@
 - dọn nhà, thể dục thể thao, rồi dừng suy nghĩ lại các vấn đề tiêu cực lại
 - xu hướng AI làm cả thình sợ thất nghiệp chứ, nhưng vẫn có thể có nền tảng kỹ thuật
 - hmmm có thể là chuyên sâu vô backend chứ không theo frontend vì không biết làm giao diện nhiều
-- 
+---
+- Mịa cái tháng gì đâu mất tiền oan nhiều vaiz ra
+    - nào là canva bấm nhầm liên kết xong nó trừ
+    - nào là google trừ tiền đèo mẹ
 1512. 
     trước giờ bình thường, tới khi yêu vô chiếm hữu cao vaiz
 - nói thật sự là sự chiếm hữu của một con người tùy theo mức độ yêu và suy nghĩ của người đó về người mình yêu
