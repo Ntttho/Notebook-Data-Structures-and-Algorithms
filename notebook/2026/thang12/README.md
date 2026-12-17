@@ -1,4 +1,9 @@
 # Tháng 12
+1712. 
+    bình thường hóa việc không kỳ vọng về mqh này đi
+- tao không bình thường được, tao kỳ vọng, tao thương em, tao yêu em
+- tao tốt hơn tốt hơn nữa, tao sẽ hết sức theo đuổi em luôn, dừng luồng suy nghĩ tiêu cực lại nha
+- eo thề tao đỉnh vaiz, chạm đỉnh của đấy vực
 1612. 
     oke suy nghĩ nhiều dừng rồi, và sau mỗi lần như vậy tao không thể làm được gì
 - dọn nhà, thể dục thể thao, rồi dừng suy nghĩ lại các vấn đề tiêu cực lại
