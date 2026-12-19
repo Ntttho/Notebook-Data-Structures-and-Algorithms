@@ -1,4 +1,14 @@
 # Tháng 12
+1812. 
+    Em yên tâm nhé, sẽ tới lúc thôi
+- đối với em thậm chí là tiền anh không sợ mất. Thà mất tiền, mất thời gian hơn là mất em.
+- và sẽ cũng tới lúc đó, anh sẽ cầm theo một bó hồng, đứng trước mặt và tỏ tình bằng lời nói trực tiếp, hôm đó anh sẽ lên plan kĩ cho 2 đứa mình, em chỉ việc ngồi sau anh chở và vui thôi
+- anh hong muốn em thiệt thòi với bất kỳ ai cả
+- thắc mắc lắm, yêu nhau tại sao hong được phụ thuộc cảm xúc vào đối phương vậy nhể, hong để tâm vậy yêu làm gì đúng hong. Nếu mà em đọc được thì, em ơi, anh chỉ là kiềm hảm, chỉ tỏ ra chửng chạc hơn thôi, chứ yêu em, nhớ em như bán sống bán chết á. Tuần này hong gập em sao tg trôi nó lâu dã man tận luôn!
+---
+- ngày hôm nay e là khá nhiều việc đó, nhưng phần lớn thời gian vẫn sẽ đâm đầu vào học tiếng anh ha, mục tiêu của bayh là 650+ toeic cô gắng hết sức có thể
+- hạng mục phần có thể tự giỏi, tiếng anh giao tiếp thì đơn giản, tiếng anh ghi viết thì từ từ học sau, viết dở viết sai ngữ pháp, viết không biết dùng từ, viết ngu thấy mẹ
+
 1712. 
     bình thường hóa việc không kỳ vọng về mqh này đi
 - tao không bình thường được, tao kỳ vọng, tao thương em, tao yêu em
