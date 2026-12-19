@@ -8,7 +8,7 @@
 ---
 - ngày hôm nay e là khá nhiều việc đó, nhưng phần lớn thời gian vẫn sẽ đâm đầu vào học tiếng anh ha, mục tiêu của bayh là 650+ toeic cô gắng hết sức có thể
 - hạng mục phần có thể tự giỏi, tiếng anh giao tiếp thì đơn giản, tiếng anh ghi viết thì từ từ học sau, viết dở viết sai ngữ pháp, viết không biết dùng từ, viết ngu thấy mẹ
-
+- Tự đẻ ra việc để mà làm chứ ngồi không chẳng baoh có được em
 1712. 
     bình thường hóa việc không kỳ vọng về mqh này đi
 - tao không bình thường được, tao kỳ vọng, tao thương em, tao yêu em
