@@ -1,10 +1,26 @@
 # Tháng 12
+1912. 
+    Vốn dĩ không phải là căn bệnh mất ngủ hay lo âu bình thường
+- tao cứ nghĩ nhiều hoài à, mọi sự thay đổi, mọi hoạt động mxh, mọi sự đều không muốn nhưng luôn suy nghỉ tiêu cực nhể
+- tao chẳng biết nửa, chạm tới cảm xúc tao làm gì cũng rướm nước mắt hết vậy nhể
+- yêu chứ, tao muốn đánh đổi tg công sức, đánh đổi mọi thứ để tốt lên ngay lặp tức, tao muốn được yêu, nhưng không tài nào cho em thấy được điểm mạnh của tao
+    - nó chỉ là sự kiên trì, làm mãi làm mãi
+    - tao thật sự chẳng giỏi giang gì, thứ con người khác nhìn tao có thể là giỏi, nhưng chỉ là cái vỏ của sự kiên trì chạy từ từ như rùa bò của tao, tao chẳng giỏi nhớ
+    - thứ tao giỏi là tính toán kia mà!
+- thực sự thì có những thứ không thể nói ra khi tâm sự với ai đó, tao tưởng tình yêu sẻ là được chia sẻ và cảm thông chứ nhể
+- kệ đi, cái trái đất cho này bào mòn tao sao cũng được, nhưng tao muốn để cho mẹ, cho em không bao giờ phải cực
+- tao làm vì tao, vì cái khát vọng của tao, tao học vì tao, tao level up vì tao, vì cái tương lai lo được cho mẹ, cho em
+- ***Tao làm được***
+---
+- eo lần này ra không còn tình cờ gặp chú nữa, chú đó tính lành, lối sống dân thành phố, độc thân ở giá nhưng mà cũng chill guy lắm cơ
+
 1812. 
     Em yên tâm nhé, sẽ tới lúc thôi
 - đối với em thậm chí là tiền anh không sợ mất. Thà mất tiền, mất thời gian hơn là mất em.
 - và sẽ cũng tới lúc đó, anh sẽ cầm theo một bó hồng, đứng trước mặt và tỏ tình bằng lời nói trực tiếp, hôm đó anh sẽ lên plan kĩ cho 2 đứa mình, em chỉ việc ngồi sau anh chở và vui thôi
 - anh hong muốn em thiệt thòi với bất kỳ ai cả
 - thắc mắc lắm, yêu nhau tại sao hong được phụ thuộc cảm xúc vào đối phương vậy nhể, hong để tâm vậy yêu làm gì đúng hong. Nếu mà em đọc được thì, em ơi, anh chỉ là kiềm hảm, chỉ tỏ ra chửng chạc hơn thôi, chứ yêu em, nhớ em như bán sống bán chết á. Tuần này hong gập em sao tg trôi nó lâu dã man tận luôn!
+- ***dù em có như thế nào, dù có bất kỳ dấu hiệu kỳ lạ như nào, miễn là trong em anh còn tồn tại, thì anh vẫn luôn ở đây, anh vẫn luôn nhìn em, luôn hướng về em, luôn yêu em một cách chân thật nhất***
 ---
 - ngày hôm nay e là khá nhiều việc đó, nhưng phần lớn thời gian vẫn sẽ đâm đầu vào học tiếng anh ha, mục tiêu của bayh là 650+ toeic cô gắng hết sức có thể
 - hạng mục phần có thể tự giỏi, tiếng anh giao tiếp thì đơn giản, tiếng anh ghi viết thì từ từ học sau, viết dở viết sai ngữ pháp, viết không biết dùng từ, viết ngu thấy mẹ
