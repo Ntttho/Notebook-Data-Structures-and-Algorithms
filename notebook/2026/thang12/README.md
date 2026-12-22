@@ -4,6 +4,19 @@
 - những gì ôn lại: data analysic - spring boot gradlew - microservice system design, devopt ci cd, githup action (lý thuyết)
 - học node backend, tối về in đề tiếng anh học
 - lộ trình là như thế, học nhiều ôn tập kiếm chát ít chút đi thi đổi chứng chỉ rồi đi làm
+---
+- tình cờ lần 3 chú bảo này nè
+    - chú nói đúng, mọi cá thể đều biết rõ mình thiếu thứ gì và cần gì
+    - chính xác thì nhìn vào những thứ đó mà quyết định hành động của nó tiếp theo và căn nhắc tới mục đích đó thì thứ cần có đầu tiên là có thể hay không thể thực hiện
+    - cũng giống như tình cảm vậy, con đang thiếu vắng đi sự quan tâm, sẻ chia, con bị vơi đi sự đầy đặng trong lòng con mới có một cái ý muốn là làm cách nào con lắp đầy nó.
+    - con tìm cách để bạn quan tâm con, tìm cách để bạn yêu con và con nhận thấy được nó, nổi cô đơn, từ đó sự muốn được thấu hiểu của con được thỏa mản
+- nhưng với tao thì tao lại suy nghỉ cho em
+    - những thứ mà tao mong muốn nó có thể làm em cảm thấy không an toàn, cảm thấy nó xen quá nhiều đời tư của mình
+    - tôi hiểu tính em 1 phần ít nhiều, em muốn tự lập hơn, em muốn chẳng ai có thể chạm sâu vào cái không gian riêng tư, cái sự an toàn mà em đã xây sẳn
+    - em cần sự tự do và không ai quản
+- sự thật là như vậy, tao cực kì yêu em nên tao sẽ chỉ là cái để lúc nào em cần tao có mặt thôi, tao không muốn làm nhứng thứ mà em không muốn, thực sự là đánh đổi rất nhiều sự riêng tư của em mới có thể làm thỏa mản cái sự mong muốn của tao, và nghỉ lại thì tao không muốn điều đó.
+- vậy nên là em muốn như nào thì tao cũng hài lòng đón nhận, cho dù đó là sự không bao giờ gặp lại, mang lại thoải mái cho em thì tao đều chấp nhận
+- có lẽ một phần cái mong muốn của tao là cái cho em vui cho em cưới, thoải mái, nó mạnh hơn là cái mong muốn lắp đầy sự an toàn, thiếu tình cảm trong tao. Vậy đi
 2112. 
 - tính chỉ muốn nói về cái kén, gắn bó lo âu và sự né tránh, nhưng mà thôi tôi nghỉ lại rồi chẳng cần đâu
 2012. 
