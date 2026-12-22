@@ -4,6 +4,14 @@
 - những gì ôn lại: data analysic - spring boot gradlew - microservice system design, devopt ci cd, githup action (lý thuyết)
 - học node backend, tối về in đề tiếng anh học
 - lộ trình là như thế, học nhiều ôn tập kiếm chát ít chút đi thi đổi chứng chỉ rồi đi làm
+2112. 
+- tính chỉ muốn nói về cái kén, gắn bó lo âu và sự né tránh, nhưng mà thôi tôi nghỉ lại rồi chẳng cần đâu
+2012. 
+    cảm giác như chỉ là sự lựa chọn, chứ không hề có tình cảm
+- ai biết gì đâu tôi chỉ tìm lại một đống ảnh củ từ bạn bè, những tấm ảnh thấy sự gần gửi của một người bạn của em
+- ganh tị chứ, ganh tị rất nhiều luôn
+- tính khí nóng không tin bất kỳ lời nói nào của ai cả nên mình hay đa nghi mọi điều, à mà nó lại là thứ giết chết đi mối quan hệ của mẹ, nên mình tập dần bỏ nó đi
+
 1912. 
     Vốn dĩ không phải là căn bệnh mất ngủ hay lo âu bình thường
 - tao cứ nghĩ nhiều hoài à, mọi sự thay đổi, mọi hoạt động mxh, mọi sự đều không muốn nhưng luôn suy nghỉ tiêu cực nhể
