@@ -1,4 +1,9 @@
 # Tháng 12
+2212. 
+    Tiếng anh, base backend node + ôn tập - family mart
+- những gì ôn lại: data analysic - spring boot gradlew - microservice system design, devopt ci cd, githup action (lý thuyết)
+- học node backend, tối về in đề tiếng anh học
+- lộ trình là như thế, học nhiều ôn tập kiếm chát ít chút đi thi đổi chứng chỉ rồi đi làm
 1912. 
     Vốn dĩ không phải là căn bệnh mất ngủ hay lo âu bình thường
 - tao cứ nghĩ nhiều hoài à, mọi sự thay đổi, mọi hoạt động mxh, mọi sự đều không muốn nhưng luôn suy nghỉ tiêu cực nhể
