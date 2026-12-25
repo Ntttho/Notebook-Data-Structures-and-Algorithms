@@ -1,4 +1,18 @@
 # Tháng 12
+2412. 
+    đàn ông cũng cần được than thở
+- có một số thứ tao đã nói ra, tao không được chia sẻ và không được ai cảm nhận gì
+- maybe người ngoài xem đó là lời than thở, người thì bảo chuyện nhỏ, nhưng tao không cần ai đánh giá, không cần ai nói gì
+    - tao chỉ cần người ta nghe, chỉ cần người nghe mà thôi
+    - tiết là tao không thể nào mà tao nói cho mẹ những thứ bộn bề của tao
+    - tủi là lúc mà tao có quá ít bạn bè thân thiết để mà tâm sự
+- tao sẻ tập nghe bản thân mình và tự thấu cảm, đm như cảm nhận nổi đâu của pain vậy
+- dạy chứ tao cảm nhân được rồi á
+    - cảm nhận được mất đi người thân
+    - cảm nhận được sự thiếu sót của sự chia tay, đổ vở
+    - cảm nhận được cái đau sót của việc cô đơn, tủi thân, làm chổ dựa cho người khác nữa chứ
+    - quá nhiều điều không phải là tốt đẹp
+2312. 
 2212. 
     Tiếng anh, base backend node + ôn tập - family mart
 - những gì ôn lại: data analysic - spring boot gradlew - microservice system design, devopt ci cd, githup action (lý thuyết)
