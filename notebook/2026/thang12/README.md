@@ -1,4 +1,31 @@
 # Tháng 12
+2512. 
+    noel năm nay, có một người mình yêu, nhưng lại không đi cùng
+- có lẽ em cũng đi chơi noel, đi cùng gia đình, nhưng đối với tôi thì luôn một mình
+- chẳng bao giờ là noel cùng bạn bè, hay gia đình gì cả
+- uầy nhớ lại năm nào ở Đắk Lắk cũng vậy, noel là xin mẹ 20 40k lên nhà thờ đớp, lên lần nào cũng tàn tiệc ngta đi về hết rồi đem tiền về trả mẹ chứ nhất quyết là không ăn vặt hay uống nước
+- tới chừ thấy mình tủi thân vải
+---
+- cũng buồn chứ, em bảo gia đình làm khó em, tao dám chở em đi thì em cũng bị rày hỏi đía các thứ
+- chẳng biết bao giờ thì thức hạnh phúc đó mới đày đặn được nữa
+- tao trách chứ, trách bản thân tao chưa đủ hoàn hảo để tình cảm em dành cho tao chưa đủ lớn, kể cả, mọi tiêu chí tao chỉ thiếu một thứ là gia thế
+- haizz từ từ thôi, tao đang bình thường hóa rất nhiều chuyện về em
+    - bình thường hóa việc em nói em là vợ của ai đó
+    - bình thường hóa em nói ai đó là chồng
+    - và bình thường hóa việc tao yêu hết lòng nhưng vẫn chia xa
+- tiêu cực là thế nhưng tao biết 1 thứ rằng là, thế giới này không một thứ gì là chắc chắn. Thứ duy nhất là vẫn còn sống để cảm nhận, để biết mình còn yêu, còn thương
+- sau thời gian dài tiêu cực thì tao đã nhìn nhận được rất nhiều, tao không cần chứng minh gì với ai cả, kể cả bạn gái của tao. thứ cần chính xác là tao phải giỏi hơn mỗi ngày, để đến cuối cùng tao đủ lý trí để mà sống khi không còn ai ở bên cảnh.
+---
+- tiêu cực chứ, tao bị siêu tiêu cực á. noel buồn tâm sự siếu ha. ghi xong rồi đi dạo nè
+    - tao từng tự tay rạch tay một đường dài, cảm giác đau ngoài da cho tao biết được tao còn sống, cho tao thấy máy cái nổi đau trong lòng á "muỗi"
+    - và tao đã nghỉ rất nhiều về việc, thế giới này không còn gì là tao chưa tận hưởng, có thể là một số thứ như con gái, tình yêu. Nên thế, tới khi không còn mẹ, tao chẳng tiết sống làm gì cả.
+    - chìm đắm trong sự tiêu cực đó cũng gần 3 4 tháng thì tao gặp được em, tao nghỉ đùa là có bạn này có lẽ sẻ được yêu, và tao sẽ có lại sự hối tiết với cái chết. Thực ra là đúng á, tao hối tiết với cái chết thật, tao sợ chết vl ra, tao còn người thương mà, tao còn mẹ, còn anh tao, còn cả đứa cháu tao hứa tao ở giá thì tao sẽ nhận nuôi nó nữa á. Tao không dám chết nữa tụi mày ạ. Nhưng mà nghỉ đùa thôi ai dè tao cảm giác tao không được yêu đủ nhiều, tham vọng tao lớn lắm. Mọi sự tao dần thấy tao không là gì nếu tao không có bất kỳ đồng nào trong túi. Tiền nó đánh đổi nhiều thứ
+    - nói vậy chứ ông trời lở ban cho tao trăm năm tuổi thọ rồi chẳng lẽ tao hong sài, sài cho đủ chứ, tao còn chưa được hưởng vị đời mà, chưa được hưởng vị làm ra đồng tiền, còn chưa báo hiếu, chưa cho em thấy được tao giỏi như nào nữa cơ mà
+    - cố gắng lên hen
+---
+- tao chắc chắn là chưa thể mà đi làm ngay được, còn bám mẹ dài dài, phung phí dài dài, như lịch trên trường cũng quá khó cho tao, khi xếp lịch buổi chiều, đi học rồi đi làm kiểu gì má? 
+- vậy nên là ơm, người nào rồi cũng thành shipper thôi, qua năm đi tao đăng ký chạy, chỉ là mất vài trăm đăng ký nhưng ít ra có được đồng này đồng kia
+
 2412. 
     đàn ông cũng cần được than thở
 - có một số thứ tao đã nói ra, tao không được chia sẻ và không được ai cảm nhận gì
